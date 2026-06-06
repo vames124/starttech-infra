@@ -18,6 +18,10 @@ jobs:
     name: "Terraform Provisioning"
     runs-on: ubuntu-latest
     
+    defaults:
+      run:
+        working-directory: ./terraform
+    
     env:
       AWS_REGION: "eu-west-2"
 
